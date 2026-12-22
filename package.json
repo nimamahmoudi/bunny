@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "build": "next build",
     "dev": "next dev",
@@ -10,31 +13,25 @@
     "start": "next start"
   },
   "dependencies": {
-    "@t3-oss/env-nextjs": "^0.7.1",
-    "next": "16.5.2",
-    "next-auth": "^4.24.5",
+    "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "zod": "^3.22.4"
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/eslint": "^8.44.7",
-    "@types/node": "^18.17.0",
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
-    "@typescript-eslint/eslint-plugin": "^6.11.0",
-    "@typescript-eslint/parser": "^6.11.0",
-    "autoprefixer": "^10.4.14",
-    "eslint": "^8.54.0",
-    "eslint-config-next": "^14.0.4",
-    "postcss": "^8.4.31",
-    "prettier": "^3.1.0",
-    "prettier-plugin-tailwindcss": "^0.5.7",
-    "tailwindcss": "^3.3.5",
-    "typescript": "^5.1.6"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.7.1",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.35",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0"
   },
   "ct3aMetadata": {
     "initVersion": "7.26.0"
-  },
-  "packageManager": "npm@10.2.3"
+  }
 }
